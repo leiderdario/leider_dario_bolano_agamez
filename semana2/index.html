@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formulario Participa</title>
+  <title>Formulario Participa – Programadores Para La Paz</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,43 +15,70 @@
       <p>
         Este formulario permite recoger propuestas, ideas o necesidades de la comunidad.
         La información será usada únicamente con fines de participación y organización comunitaria.
+        Tu voz importa: comparte lo que necesitas o lo que quieres mejorar en tu entorno.
       </p>
 
       <form>
+
         <div class="campo">
-          <label for="nombre">Nombre</label>
-          <input 
-            type="text" 
-            id="nombre" 
-            name="nombre" 
-            placeholder="Escribe tu nombre">
+          <label for="nombre">Nombre completo</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Escribe tu nombre y apellido"
+            autocomplete="name">
+        </div>
+
+        <div class="campo">
+          <label for="barrio">Barrio o comunidad</label>
+          <input
+            type="text"
+            id="barrio"
+            name="barrio"
+            placeholder="¿De qué barrio o comunidad eres?">
+        </div>
+
+        <div class="campo">
+          <label for="categoria">Categoría de la propuesta</label>
+          <select id="categoria" name="categoria">
+            <option value="">-- Selecciona una categoría --</option>
+            <option value="educacion">Educación</option>
+            <option value="salud">Salud</option>
+            <option value="seguridad">Seguridad</option>
+            <option value="medio_ambiente">Medio ambiente</option>
+            <option value="cultura">Cultura y recreación</option>
+            <option value="infraestructura">Infraestructura</option>
+            <option value="otro">Otro</option>
+          </select>
         </div>
 
         <div class="campo">
           <label for="propuesta">Propuesta o mensaje</label>
-          <textarea 
-            id="propuesta" 
-            name="propuesta" 
-            placeholder="Escribe tu propuesta para la comunidad"></textarea>
+          <textarea
+            id="propuesta"
+            name="propuesta"
+            placeholder="Escribe tu propuesta para la comunidad. Sé claro y específico para que pueda ser atendida correctamente."></textarea>
         </div>
 
         <div class="campo">
-          <label for="contacto">Correo o teléfono de contacto opcional</label>
-          <input 
-            type="text" 
-            id="contacto" 
-            name="contacto" 
+          <label for="contacto">Correo o teléfono de contacto <span class="opcional">(opcional)</span></label>
+          <input
+            type="text"
+            id="contacto"
+            name="contacto"
             placeholder="Este campo es opcional">
         </div>
 
-        <div class="campo">
-          <label>
-            <input type="checkbox" name="consentimiento">
-            Acepto que mi información sea usada únicamente para fines de participación comunitaria.
+        <div class="campo campo-check">
+          <label class="label-check">
+            <input type="checkbox" name="consentimiento" id="consentimiento">
+            <span>Acepto que mi información sea usada únicamente para fines de participación comunitaria.</span>
           </label>
         </div>
 
         <button type="submit">Enviar participación</button>
+
       </form>
     </section>
   </main>

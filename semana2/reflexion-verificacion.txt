@@ -1,14 +1,21 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
-Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
-
-1. ¿Por qué no se debe compartir cualquier información sin verificar?
-2. ¿Cómo ayuda la verificación responsable a proteger a una comunidad?
-3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
-4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
+Nombre del estudiante: Leider Dario Bolaño Agámez
+Fecha: Abril 2026
+Nombre de la rama: leider_bolano
 
 Respuesta:
+Compartir información sin verificarla puede causar daños reales a personas y comunidades enteras,
+ya que los datos falsos generan miedo, desconfianza y decisiones equivocadas. En el entorno digital
+actual, donde la información circula a gran velocidad, un solo mensaje erróneo puede volverse viral
+y afectar a miles de personas antes de que alguien lo corrija. Por eso, verificar lo que se comparte
+no es solo una buena práctica, sino una responsabilidad ciudadana. Cuando los miembros de una
+comunidad comprueban las fuentes antes de difundir noticias o propuestas, protegen la convivencia y
+fortalecen la confianza colectiva. La accesibilidad, por su parte, también es una forma de inclusión
+digital: si una herramienta, un formulario o un sitio web no puede ser usado por personas con
+discapacidad, adultos mayores o quienes tienen poca experiencia tecnológica, esa comunidad queda
+excluida de la participación. El formulario "Participa" representa precisamente este puente entre
+tecnología y ciudadanía: ofrece un canal claro, respetuoso y sencillo para que cualquier persona
+pueda expresar sus necesidades o propuestas sin importar su nivel educativo o habilidades digitales.
+En conclusión, verificar información y diseñar herramientas accesibles son dos formas concretas de
+construir una sociedad más justa, informada y participativa.

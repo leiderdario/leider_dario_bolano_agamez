@@ -1,35 +1,57 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Leider Dario Bolaño Agámez
+Fecha: Abril 2026
+Nombre de la rama: leider_bolano
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: Sí. El formulario tiene el título "Formulario Participa" visible en la parte superior,
+escrito con una etiqueta <h1> de gran tamaño y color destacado, lo que permite identificar
+inmediatamente el propósito de la página.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: Sí. En el párrafo introductorio se indica explícitamente que la información
+será usada únicamente con fines de participación y organización comunitaria, y se invita
+al usuario a compartir sus propuestas o necesidades.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: Sí. Todos los campos del formulario cuentan con su etiqueta <label> vinculada
+mediante el atributo "for", lo que facilita la comprensión de qué información se solicita
+en cada espacio y mejora la compatibilidad con lectores de pantalla.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: Sí. Se utilizan palabras del español cotidiano, sin tecnicismos ni términos
+complejos. Los textos de ayuda (placeholder) dentro de los campos orientan al usuario
+con instrucciones claras y directas.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Sí. Solo se solicita la información esencial: nombre, barrio, categoría de
+la propuesta, el mensaje principal y, de manera opcional, datos de contacto. El campo
+de contacto está marcado como opcional para no obligar al usuario a entregarlo.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Sí. El campo "Propuesta o mensaje" es un textarea de altura amplia con un
+texto de ayuda que invita al usuario a ser claro y específico. Además permite redimensionarlo
+verticalmente si necesita más espacio.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Sí. Hay una casilla de verificación (checkbox) donde el usuario acepta
+explícitamente que su información sea usada solo para fines de participación comunitaria,
+garantizando transparencia y respeto por los datos personales.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Sí. El botón dice "Enviar participación", un texto descriptivo que indica
+con precisión qué ocurrirá al hacer clic, evitando mensajes genéricos como "Aceptar"
+o "Continuar".
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: Sí. Se usa un tamaño de fuente de 15-16px, buen contraste entre el texto
+oscuro y el fondo claro, espaciado adecuado entre campos y colores consistentes.
+Los estados de foco tienen un borde visible (outline) para usuarios que navegan con teclado.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Agregaría mensajes de error claros cuando el usuario intente enviar el
+formulario con campos obligatorios vacíos, para orientarlo sin frustración. También
+añadiría soporte para lector de pantalla con atributos aria-required y aria-describedby,
+y consideraría una versión en un tamaño de fuente más grande para personas adultas mayores
+o con dificultades visuales. Finalmente, incluiría una confirmación visual tras el envío.
